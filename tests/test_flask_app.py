@@ -149,7 +149,7 @@ class TestFlaskAppTemplates:
         
         # Should contain base template elements
         assert b'Launch the Nukes' in response.data
-        assert b'tailwindcss' in response.data.lower()
+        assert b'tailwind.js' in response.data.lower()
     
     def test_dashboard_template_content(self, client):
         """Test dashboard template content."""
